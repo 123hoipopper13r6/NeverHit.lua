@@ -10,9 +10,9 @@ A Roblox HvH (Hacker vs. Hacker) script, for games like **PenaBlox HvH**.
 
 ## Features
 
-- **HvH:** Uhhh maybe no spread and stuff. Depends on the place.
-- **Game Compatibility:** Primary support for **PenaBlox HvH**, with support for other HvH places.
-- **Junky & Slow:** Very bad coder, everything could be faster.
+- **HvH:** No-spread and other game-specific features. Availability varies by game.
+- **Game Support:** Primarily targets **PenaBlox HvH (Original)**. Support for the **PenaBlox Recode** is planned.
+- **Performance:** Ongoing optimizations. Some parts are still held together with duct tape.
 
 ---
 
@@ -29,6 +29,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/123hoipopper13r6/Neve
 
 | Game | Status |
 |:---|:---:|
+| PenaBlox Recode | ![In development](https://img.shields.io/badge/coverage-45%25-orange) |
 | PenaBlox HvH | ![Unsupported](https://img.shields.io/badge/unsupported-red?style=flat-square) |
 | Sultanisimus | ![Supported](https://img.shields.io/badge/supported-brightgreen?style=flat-square) |
 | Europhium | ![Unsupported](https://img.shields.io/badge/unsupported-red?style=flat-square) |
