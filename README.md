@@ -23,25 +23,20 @@ Run the script directly using your executor(Madium,Real,Volt and etc...):
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/123hoipopper13r6/NeverHit.lua/refs/heads/main/Loader.lua"))()
+
 ```
+
+## Game Compatibility
+
+| Game | Status |
+|:---|:---:|
+| PenaBlox HvH | ![Unsupported](https://img.shields.io/badge/unsupported-red?style=flat-square) |
+| Sultanisimus | ![Supported](https://img.shields.io/badge/supported-brightgreen?style=flat-square) |
+| Europhium | ![Unsupported](https://img.shields.io/badge/unsupported-red?style=flat-square) |
 
 ---
 
-## Supported Games
-
-```css
-+ = up
-```
-```css
-- = down
-```
-
-- **[ + ]** **PenaBlox HvH**
-- **[ + ]** **Sultanisimus**
-- **[ - ]** **Europhium**
-- [ ] *More coming soon...*
-
----
+*More games will be supported in future updates.*
 
 ## Disclaimer
 
