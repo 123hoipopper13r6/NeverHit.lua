@@ -29,10 +29,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/123hoipopper13r6/Neve
 
 | Game | Status |
 |:---|:---:|
-| PenaBlox Recode | ![In development](https://img.shields.io/badge/coverage-45%25-orange) |
-| PenaBlox HvH | ![Unsupported](https://img.shields.io/badge/unsupported-red?style=flat-square) |
-| Sultanisimus | ![Supported](https://img.shields.io/badge/supported-brightgreen?style=flat-square) |
-| Europhium | ![Unsupported](https://img.shields.io/badge/unsupported-red?style=flat-square) |
+| PenaBlox Recode | ![In Development](https://img.shields.io/badge/status-in_development-orange?style=flat-square) |
+| PenaBlox HvH (Original) | ![Working](https://img.shields.io/badge/status-working-brightgreen?style=flat-square) |
+| Sultanisimus | ![Update Required](https://img.shields.io/badge/status-update_required-yellow?style=flat-square) |
+| Europhium | ![Update Required](https://img.shields.io/badge/status-update_required-yellow?style=flat-square) |
 
 ---
 
